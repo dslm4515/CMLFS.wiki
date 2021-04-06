@@ -1,4 +1,4 @@
-# Build a freestanding libc++ (on Gentoo)
+# Build a freestanding libc++ (on Gentoo with LLVM 3.x)
 _Copied from https://blogs.gentoo.org/gsoc2016-native-clang/2016/05/05/build-a-freestanding-libcxx/ for easier viewing and reference_
 
 libc++ is the C++ standard library implemented by LLVM and an essential part of the clang-based toolchain we’re going to build. In this post I’ll demonstrate how to build a freestanding libc++ on Gentoo.
