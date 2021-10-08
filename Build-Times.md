@@ -23,3 +23,4 @@ _LLVMTOOLS_
 | ncurses | 0.61 | 0m46.598s |
 | Clang | 115.4 | 146m10.729s |
 | Binutils | 1.5 | 1m53.946s |
+| GCC | 7.3 | 9m13.005s | 
