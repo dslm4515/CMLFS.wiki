@@ -30,3 +30,26 @@ _LLVMTOOLS_
 | DejaGNU | 0.1 | 0m0.058s |
 | M4 | 0.14 | 0m10.496s |
 | Bash | 0.25 | 0m18.942s |
+| Bison | ? | 0m11.954s |
+| Bzip2 | ? | 0m4.333s |
+| coreutils | ? | 0m39.725s |
+| diffutils | ? | 0m10.139s |
+| file | ? | 0m3.646s |
+| findutils | ? | 0m12.774s |
+| gawk | ? | 0m13.930s |
+| gettext-tiny | ? | 0m0.244s |
+| grep | ? | 0m9.893s |
+| gzip | ? | 0m2.952s |
+| make | ? | 0m3.865s |
+| patch | ? | 0m5.516s |
+| perl | ? | 2m14.184s |
+| sed | ?| 0m7.283s |
+| tar | ? | 0m15.296s |
+| texinfo | ? | 0m21.559s |
+| xz | ? | 0m13.069s |
+| flex | ? | 0m6.603s |
+| vim | ? | 0m53.578s |
+| nano | ? | 0m8.044s |
+| CMake | ? | 10m57.641s |
+| Python| ? | 1m21.636s |
+| Samurai | ? | 0m0.641s |
