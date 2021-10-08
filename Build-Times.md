@@ -24,3 +24,9 @@ _LLVMTOOLS_
 | Clang | 115.4 | 146m10.729s |
 | Binutils | 1.5 | 1m53.946s |
 | GCC | 7.3 | 9m13.005s | 
+| GCC's Libstdc++ | 0.41 | 0m30.966s |
+| TCL | 1.5 | 1m52.495s |
+| Expect | 1.6 | 0m2.448s |
+| DejaGNU | 0.1 | 0m0.058s |
+| M4 | 0.14 | 0m10.496s |
+| Bash | 0.25 | 0m18.942s |
